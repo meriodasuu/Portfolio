@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Компьютерные клубы Вологды - список и подробная информация о всех игровых клубах города">
+    <title>Компьютерные клубы Вологды | Клубы</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Orbitron:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <nav class="main-nav">
+                <div class="logo">
+                    <a href="index.html"><span>Cyber</span>Vologda</a>
+                </div>
+                <div class="menu-toggle" id="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="clubs.html" class="active">Клубы</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="contact.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Компьютерные клубы Вологды</h1>
+            <p>Полный список игровых клубов города с подробной информацией</p>
+        </div>
+    </section>
+
+    <section class="club-list">
+        <div class="container">
+            <div class="club-filters">
+                <div class="filter-group">
+                    <label for="district">Район:</label>
+                    <select id="district">
+                        <option value="all">Все районы</option>
+                        <option value="center">Центр</option>
+                        <option value="south">Южный район</option>
+                        <option value="east">Восточный район</option>
+                        <option value="west">Западный район</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="price">Цена за час:</label>
+                    <select id="price">
+                        <option value="all">Любая</option>
+                        <option value="cheap">До 100 ₽</option>
+                        <option value="medium">100-150 ₽</option>
+                        <option value="expensive">Более 150 ₽</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <button class="btn btn-small">Применить фильтры</button>
+                </div>
+            </div>
+
+            <div class="clubs-detailed">
+                <div class="club-item" id="cyberspace">
+                    <div class="club-item-header">
+                        <div class="club-item-image club-image-1"></div>
+                        <div class="club-item-info">
+                            <h2>Prem Club</h2>
+                            <p class="club-address"><i class="fas fa-map-marker-alt"></i> ул. Герцена, 32</p>
+                            <p class="club-phone"><i class="fas fa-phone"></i> +7 (8172) 25-67-89</p>
+                            <div class="club-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>5</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="club-item-details">
+                        <div class="club-specs">
+                            <div class="spec-item">
+                                <i class="fas fa-desktop"></i>
+                                <h4>Оборудование</h4>
+                                <p>25 игровых ПК с RTX 4060, i5-12400f, 16GB RAM, 390/280Hz мониторы</p>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-clock"></i>
+                                <h4>Режим работы</h4>
+                                <p>Круглосуточно, без выходных</p>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-ruble-sign"></i>
+                                <h4>Цены</h4>
+                                <p>Будни: 150 ₽/час<br>Выходные: 160 ₽/час</p>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-coffee"></i>
+                                <h4>Дополнительно</h4>
+                                <p>Кальяны, консольная зона, фут-зона, заказ еды к игровому месту</p>
+                            </div>
+                        </div>
+                        <div class="club-description">
+                            <h3>О клубе</h3>
+                            <p>Prem Club — лучший компьютерный клуб Вологды, оснащенный современным оборудованием. Клуб предлагает комфортные условия для игры как начинающим геймерам, так и продвинутым киберспортсменам.</p>
+                            <p>В клубе регулярно проводятся турниры по популярным дисциплинам: CS:GO, Dota 2, Valorant, Fortnite. Имеется зона отдыха, где можно перекусить и выпить напитки во время перерывов.</p>
+                        </div>
+                        <div class="club-perks">
+                            <h3>Преимущества</h3>
+                            <ul>
+                                <li><i class="fas fa-check-circle"></i> Мощные компьютеры последнего поколения</li>
+                                <li><i class="fas fa-check-circle"></i> Удобные игровые кресла</li>
+                                <li><i class="fas fa-check-circle"></i> Высокоскоростной интернет</li>
+                                <li><i class="fas fa-check-circle"></i> Система кондиционирования воздуха</li>
+                                <li><i class="fas fa-check-circle"></i> Программа лояльности для постоянных клиентов</li>
+                                <li><i class="fas fa-check-circle"></i> Профессиональное игровое оборудование</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="club-item" id="ace">
+                    <div class="club-item-header">
+                        <div class="club-item-image club-image-2"></div>
+                        <div class="club-item-info">
+                            <h2>Cyber/Spot</h2>
+                            <p class="club-address"><i class="fas fa-map-marker-alt"></i> ул. Ленина, 6</p>
+                            <p class="club-phone"><i class="fas fa-phone"></i> +7 (8172) 33-44-55</p>
+                            <div class="club-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star-half-alt"></i>
+                                <span>4.5</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="club-item-details">
+                        <div class="club-specs">
+                            <div class="spec-item">
+                                <i class="fas fa-desktop"></i>
+                                <h4>Оборудование</h4>
+                                <p>50 игровых ПК с RTX 2060, i5-9500F, 16GB RAM, 165/240Hz мониторы</p>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-clock"></i>
+                                <h4>Режим работы</h4>
+                                <p>Круглосуточно</p>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-ruble-sign"></i>
+                                <h4>Цены</h4>
+                                <p>от 100 ₽/час</p>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-coffee"></i>
+                                <h4>Дополнительно</h4>
+                                <p>Снек-бар, PlayStation 5</p>
+                            </div>
+                        </div>
+                        <div class="club-description">
+                            <h3>О клубе</h3>
+                            <p>Cyber/Spot — уютный компьютерный клуб в центре города с доступными ценами и качественным оборудованием. Клуб подходит для любителей поиграть в комфортной атмосфере.</p>
+                            <p>Здесь часто собираются любители стратегий и кооперативных игр. Дружелюбный персонал поможет с настройкой и подскажет по любым вопросам.</p>
+                        </div>
+                        <div class="club-perks">
+                            <h3>Преимущества</h3>
+                            <ul>
+                                <li><i class="fas fa-check-circle"></i> Отличное расположение в центре города</li>
+                                <li><i class="fas fa-check-circle"></i> Демократичные цены</li>
+                                <li><i class="fas fa-check-circle"></i> Быстрое обслуживание</li>
+                                <li><i class="fas fa-check-circle"></i> Специальные предложения для групп</li>
+                                <li><i class="fas fa-check-circle"></i> Удобные кресла и столы</li>
+                                <li><i class="fas fa-check-circle"></i> Регулярные ночные марафоны</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="club-item" id="levelup">
+                    <div class="club-item-header">
+                        <div class="club-item-image club-image-3"></div>
+                        <div class="club-item-info">
+                            <h2>Hornet</h2>
+                            <p class="club-address"><i class="fas fa-map-marker-alt"></i>набережная 6-ой армии, 201</p>
+                            <p class="club-phone"><i class="fas fa-phone"></i> +7 (8172) 77-88-99</p>
+                            <div class="club-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>4.6</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="club-item-details">
+                        <div class="club-specs">
+                            <div class="spec-item">
+                                <i class="fas fa-desktop"></i>
+                                <h4>Оборудование</h4>
+                                <p>21 игровых ПК с RTX 3060, i5-12400f, 16GB RAM, 165/240Hz мониторы</p>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-clock"></i>
+                                <h4>Режим работы</h4>
+                                <p>Круглосуточно</p>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-ruble-sign"></i>
+                                <h4>Цены</h4>
+                                <p>от 100 руб/час</p>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-coffee"></i>
+                                <h4>Дополнительно</h4>
+                                <p>Кафе, ВИП-зона, зона отдыха</p>
+                            </div>
+                        </div>
+                        <div class="club-description">
+                            <h3>О клубе</h3>
+                            <p>Level Up — премиальный компьютерный клуб, в котором представлено оборудование высочайшего класса. Это место, где проводятся городские и региональные киберспортивные соревнования.</p>
+                            <p>Клуб разделен на несколько зон: общая игровая зона, VIP-зона, кафе. Здесь вы найдете все необходимое для комфортной игры и отдыха.</p>
+                        </div>
+                        <div class="club-perks">
+                            <h3>Преимущества</h3>
+                            <ul>
+                                <li><i class="fas fa-check-circle"></i> Топовое компьютерное оборудование</li>
+                                <li><i class="fas fa-check-circle"></i> Профессиональная киберспортивная площадка</li>
+                                <li><i class="fas fa-check-circle"></i> Отдельная VIP-зона</li>
+                                <li><i class="fas fa-check-circle"></i> Полноценное кафе с разнообразным меню</li>
+                                <li><i class="fas fa-check-circle"></i> Возможность организации командных тренировок</li>
+                                <li><i class="fas fa-check-circle"></i> Техническая поддержка на месте</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="club-item" id="game-over">
+                    <div class="club-item-header">
+                        <div class="club-item-image club-image-4"></div>
+                        <div class="club-item-info">
+                            <h2>CyberX</h2>
+                            <p class="club-address"><i class="fas fa-map-marker-alt"></i> ул. Благовещенская, 24</p>
+                            <p class="club-phone"><i class="fas fa-phone"></i> +7 (8172) 55-44-33</p>
+                            <div class="club-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star-half-alt"></i>
+                                <span>4.4</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="club-item-details">
+                        <div class="club-specs">
+                            <div class="spec-item">
+                                <i class="fas fa-desktop"></i>
+                                <h4>Оборудование</h4>
+                                <p>20 игровых ПК с GTX 2060, i5-9400F, 16GB RAM, 144/240Hz мониторы</p>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-clock"></i>
+                                <h4>Режим работы</h4>
+                                <p>Круглосуточно</p>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-ruble-sign"></i>
+                                <h4>Цены</h4>
+                                <p>от 140 руб/час</p>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-coffee"></i>
+                                <h4>Дополнительно</h4>
+                                <p>Автоматы с закусками и напитками, PS5</p>
+                            </div>
+                        </div>
+                        <div class="club-description">
+                            <h3>О клубе</h3>
+                            <p>Game Over — компьютерный клуб с демократичными ценами и хорошим расположением. Подходит для начинающих геймеров и любителей казуальных игр.</p>
+                            <p>Клуб предлагает простую, но уютную атмосферу. Здесь часто проводятся любительские турниры и совместные просмотры киберспортивных событий.</p>
+                        </div>
+                        <div class="club-perks">
+                            <h3>Преимущества</h3>
+                            <ul>
+                                <li><i class="fas fa-check-circle"></i> Доступные цены</li>
+                                <li><i class="fas fa-check-circle"></i> Удобное расположение</li>
+                                <li><i class="fas fa-check-circle"></i> Дружелюбный персонал</li>
+                                <li><i class="fas fa-check-circle"></i> Бонусы постоянным посетителям</li>
+                                <li><i class="fas fa-check-circle"></i> Свободная атмосфера</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="club-item" id="matrixgamer">
+                    <div class="club-item-header">
+                        <div class="club-item-image club-image-5"></div>
+                        <div class="club-item-info">
+                            <h2>Colizeum</h2>
+                            <p class="club-address"><i class="fas fa-map-marker-alt"></i> тц "Мармелад", 4 этаж</p>
+                            <p class="club-phone"><i class="fas fa-phone"></i> +7 (8172) 66-11-22</p>
+                            <div class="club-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star-half-alt"></i>
+                                <span>4.4</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="club-item-details">
+                        <div class="club-specs">
+                            <div class="spec-item">
+                                <i class="fas fa-desktop"></i>
+                                <h4>Оборудование</h4>
+                                <p>50 игровых ПК с RTX 2060, i5-9400f, 16GB RAM, 165/170/280Hz мониторы</p>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-clock"></i>
+                                <h4>Режим работы</h4>
+                                <p>Круглосуточно</p>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-ruble-sign"></i>
+                                <h4>Цены</h4>
+                                <p>от 100 ₽/час</p>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-coffee"></i>
+                                <h4>Дополнительно</h4>
+                                <p>Кофейня, консольный зал, настольные игры</p>
+                            </div>
+                        </div>
+                        <div class="club-description">
+                            <h3>О клубе</h3>
+                            <p>Colizeum — современный компьютерный клуб с хорошим соотношением цены и качества. Клуб ориентирован на разные категории геймеров, от казуальных до полупрофессиональных.</p>
+                            <p>Особенностью клуба является наличие кофейни и зоны отдыха с настольными играми, что позволяет разнообразить досуг. Проводятся еженедельные турниры по популярным играм.</p>
+                        </div>
+                        <div class="club-perks">
+                            <h3>Преимущества</h3>
+                            <ul>
+                                <li><i class="fas fa-check-circle"></i> Баланс цены и качества</li>
+                                <li><i class="fas fa-check-circle"></i> Современное оборудование</li>
+                                <li><i class="fas fa-check-circle"></i> Кофейня с качественными напитками</li>
+                                <li><i class="fas fa-check-circle"></i> Регулярные турниры и мероприятия</li>
+                                <li><i class="fas fa-check-circle"></i> Удобное расположение в спальном районе</li>
+                                <li><i class="fas fa-check-circle"></i> Хорошая звукоизоляция игровых зон</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="club-map">
+        <div class="container">
+            <h2 class="section-title">Расположение клубов на карте</h2>
+            <div class="map-placeholder">
+                <div class="map-message">
+                    <p>Здесь будет интерактивная карта компьютерных клубов Вологды</p>
+                    <i class="fas fa-map-marked-alt"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="index.html"><span>Cyber</span>Vologda</a>
+                    <p>Ваш путеводитель по компьютерным клубам Вологды</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Навигация</h3>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="clubs.html">Клубы</a></li>
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="contact.html">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Связаться с нами</h3>
+                    <p><i class="fas fa-envelope"></i> info@cybervologda.ru</p>
+                    <p><i class="fas fa-phone"></i> +7 (8172) 12-34-56</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="ВКонтакте"><i class="fab fa-vk"></i></a>
+                        <a href="#" aria-label="Телеграм"><i class="fab fa-telegram"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CyberVologda. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

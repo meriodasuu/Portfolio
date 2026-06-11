@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Компьютерные клубы Вологды - контакты и форма обратной связи">
+    <title>Компьютерные клубы Вологды | Контакты</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Orbitron:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <nav class="main-nav">
+                <div class="logo">
+                    <a href="index.html"><span>Cyber</span>Vologda</a>
+                </div>
+                <div class="menu-toggle" id="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="clubs.html">Клубы</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="contact.html" class="active">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Контакты</h1>
+            <p>Свяжитесь с нами для сотрудничества или задайте вопрос</p>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Как с нами связаться</h2>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Электронная почта</h3>
+                                <p><a href="mailto:info@cybervologda.ru">info@cybervologda.ru</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Телефон</h3>
+                                <p><a href="tel:+78172123456">+7 (8172) 12-34-56</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-comment"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Социальные сети</h3>
+                                <div class="contact-social">
+                                    <a href="#" aria-label="ВКонтакте"><i class="fab fa-vk"></i></a>
+                                    <a href="#" aria-label="Телеграм"><i class="fab fa-telegram"></i></a>
+                                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-schedule">
+                        <h3>Часы работы</h3>
+                        <p><strong>Пн-Пт:</strong> 9:00 - 18:00</p>
+                        <p><strong>Сб-Вс:</strong> 10:00 - 16:00</p>
+                        <p><em>Мы отвечаем на сообщения в течение 24 часов</em></p>
+                    </div>
+
+                    <div class="cooperation">
+                        <h3>Сотрудничество</h3>
+                        <p>Мы открыты для сотрудничества с компьютерными клубами, турнирными организаторами и спонсорами. Если вы заинтересованы в партнерстве, пожалуйста, свяжитесь с нами по указанным контактам или через форму обратной связи.</p>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <h2>Форма обратной связи</h2>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Ваше имя</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Электронная почта</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Тема</label>
+                            <select id="subject" name="subject">
+                                <option value="general">Общий вопрос</option>
+                                <option value="cooperation">Сотрудничество</option>
+                                <option value="suggestion">Предложения по улучшению</option>
+                                <option value="club-add">Добавление компьютерного клуба</option>
+                                <option value="other">Другое</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Сообщение</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <div class="form-group form-check">
+                            <input type="checkbox" id="agreement" name="agreement" required>
+                            <label for="agreement">Я согласен на обработку персональных данных</label>
+                        </div>
+                        <div class="form-submit">
+                            <button type="submit" class="btn btn-large">Отправить сообщение</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="faq-contact">
+                <h2 class="section-title">Часто задаваемые вопросы</h2>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Как добавить компьютерный клуб на ваш сайт?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Если вы владелец компьютерного клуба в Вологде, вы можете отправить нам запрос через форму обратной связи, выбрав тему "Добавление компьютерного клуба". Наш специалист свяжется с вами для уточнения информации.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Как сообщить об ошибке или неточности на сайте?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Если вы обнаружили ошибку или устаревшую информацию на нашем сайте, пожалуйста, сообщите нам об этом через форму обратной связи или по электронной почте. Мы оперативно проверим и внесем необходимые изменения.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Можно ли разместить рекламу на вашем сайте?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Да, мы предлагаем различные рекламные возможности для компьютерных клубов и связанных с игровой индустрией компаний. Для получения информации о рекламных пакетах и ценах, пожалуйста, свяжитесь с нашим отделом маркетинга.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="index.html"><span>Cyber</span>Vologda</a>
+                    <p>Ваш путеводитель по компьютерным клубам Вологды</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Навигация</h3>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="clubs.html">Клубы</a></li>
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="contact.html">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Связаться с нами</h3>
+                    <p><i class="fas fa-envelope"></i> info@cybervologda.ru</p>
+                    <p><i class="fas fa-phone"></i> +7 (8172) 12-34-56</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="ВКонтакте"><i class="fab fa-vk"></i></a>
+                        <a href="#" aria-label="Телеграм"><i class="fab fa-telegram"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CyberVologda. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
